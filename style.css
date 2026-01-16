@@ -1,0 +1,89 @@
+:root{
+  --primary:#5442ff;
+  --sidebar:136px;
+  --height:184px;
+}
+
+body{
+  background:#0f1116;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+  color:#fff;
+  font-family:system-ui;
+}
+
+input{ display:none }
+
+.widget-2-card{
+  display:flex;
+  width:440px;
+  height:var(--height);
+  background:#1f2027;
+  border-radius:12px;
+  padding:12px;
+}
+
+.buttons{
+  width:var(--sidebar);
+}
+
+.buttons label{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  height:40px;
+  padding:0 12px;
+  border-radius:8px;
+  font-size:13px;
+  cursor:pointer;
+  opacity:.6;
+  transition:.3s;
+}
+
+.buttons label:hover{
+  opacity:1;
+  background:rgba(255,255,255,.05);
+}
+
+#tab-security:checked ~ .buttons label[for="tab-security"],
+#tab-performance:checked ~ .buttons label[for="tab-performance"],
+#tab-customization:checked ~ .buttons label[for="tab-customization"],
+#tab-support:checked ~ .buttons label[for="tab-support"]{
+  background:var(--primary);
+  opacity:1;
+}
+
+.wrapper{
+  flex:1;
+  overflow:hidden;
+  position:relative;
+}
+
+.content{
+  position:absolute;
+  transition:.5s ease;
+}
+
+#tab-security:checked ~ .wrapper .content{ transform:translateY(0); }
+#tab-performance:checked ~ .wrapper .content{ transform:translateY(-184px); }
+#tab-customization:checked ~ .wrapper .content{ transform:translateY(-368px); }
+#tab-support:checked ~ .wrapper .content{ transform:translateY(-552px); }
+
+.block{
+  height:var(--height);
+  padding-left:20px;
+  display:flex;
+  flex-direction:column;
+}
+
+.block h2{
+  font-size:15px;
+  font-weight:500;
+}
+
+.block p{
+  font-size:13px;
+  opacity:.6;
+}
