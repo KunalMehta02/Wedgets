@@ -1,0 +1,84 @@
+Widget Tabs UI (HTML & CSS)
+
+A modern and responsive tab-based widget UI built using pure HTML and CSS.
+This component features smooth tab switching, clean layout, and a professional dark-themed design suitable for dashboards, SaaS applications, and admin panels.
+
+✨ Features
+
+📌 Pure HTML & CSS (No JavaScript required)
+
+🎨 Modern dark UI design
+
+🔄 Smooth tab transition animation
+
+📱 Responsive and flexible layout
+
+🧩 Clean, reusable component structure
+
+⚡ Lightweight and fast rendering
+
+📖 Supports dynamic content length
+
+🧱 Technologies Used
+
+HTML5
+
+CSS3 (Flexbox, Custom Properties)
+
+Bootstrap Icons
+
+📂 Project Structure
+📁 widget
+ ┣ 📄 index.html
+ ┣ 📄 style.css
+ ┗ 📄 README.md
+
+🚀 How to Use
+
+Clone the repository:
+
+git clone https://github.com/KunalMehta02//widget.git
+
+
+Open index.html in your browser.
+
+Customize the content, icons, and colors as needed.
+
+🎯 Use Cases
+
+Dashboard settings panels
+
+SaaS feature overview widgets
+
+Admin control panels
+
+Profile or configuration sections
+
+UI practice and learning projects
+
+📌 Customization
+
+You can easily customize:
+
+Sidebar width
+
+Theme colors
+
+Tab content
+
+Animations
+
+Typography
+
+All styles are centralized using CSS variables for easy modification.
+
+📄 License
+
+This project is open-source and free to use for personal and commercial projects.
+
+🙌 Author
+
+Kunal Mehta
+Frontend Developer
+
+If you find this project useful, feel free to ⭐ star the repository and share feedback.
